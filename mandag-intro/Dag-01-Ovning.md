@@ -17,9 +17,33 @@ Projektet kommer vi att vidareutveckla tillsammans under de kommande veckorna.
 - Öppna projektet i VS Code.
 - Initiera ett npm-projekt.
 - Anpassa informationen i `package.json`.
+- Lägg till `"type": "module"` i `package.json`.
 - Installera TypeScript lokalt som ett utvecklingsberoende.
-- Skapa och konfigurera `tsconfig.json` enligt förmiddagens genomgång.
+- Skapa en `tsconfig.json`.
 - Skapa en `.gitignore` som ignorerar `node_modules/` och `dist/`.
+
+### Konfigurera TypeScript
+
+Ersätt innehållet i `tsconfig.json` med följande konfiguration:
+
+```json
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "NodeNext",
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "strict": true,
+    "noEmitOnError": true,
+    "sourceMap": true
+  },
+  "include": ["src/**/*.ts"]
+}
+```
+
+Detta är den konfiguration vi kommer att använda som utgångspunkt under kursen.
+
+Använd materialet från förmiddagens genomgång om du behöver repetera vad de olika inställningarna innebär.
 
 ## 3. Skriv ditt första TypeScript-program
 
@@ -112,6 +136,7 @@ Kontrollera att du har uppnått följande innan du avslutar övningen:
 - [ ] Node.js och npm är installerade.
 - [ ] TypeScript är installerat lokalt i projektet.
 - [ ] Projektet har en korrekt konfigurerad `tsconfig.json`.
+- [ ] Jag har lagt till `"type": "module"` i `package.json`.
 - [ ] Jag kan kompilera TypeScript till JavaScript.
 - [ ] Jag kan köra programmet med Node.js.
 - [ ] Samtliga npm scripts fungerar.
