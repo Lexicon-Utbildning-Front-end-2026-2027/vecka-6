@@ -27,10 +27,6 @@ Fokus: programmeringslogik, datatyper, funktioner och datastrukturer. All kod k�
 * [MDN - JavaScript Array methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
 * [Grunderna i JavaScript](https://javascript.info/)
 
-### 🛠️ Övningar
-* [TypeScript - Variabler/Datatyper](https://github.com/linuszocom/typescript-variables)
-* [TypeScript - Arrays/listor](https://github.com/linuszocom/TypeScript-Arrays)
-* [TypeScript - Adventure](https://github.com/linuszocom/TypeScript-Adventure/tree/main)
 
 ## 📅 Måndag: Introduktion till TypeScript
 
