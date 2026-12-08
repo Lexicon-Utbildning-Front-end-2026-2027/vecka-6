@@ -5,7 +5,7 @@ const appVersion = "1.0.0";
 // Task information
 const taskTitle = "Learn TypeScript";
 const taskDescription = "Practice TypeScript fundamentals";
-const priority: number = 3;
+const priority:number = 3;
 const estimatedMinutes = 60;
 
 let spentMinutes = 20;
