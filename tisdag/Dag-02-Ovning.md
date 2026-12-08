@@ -348,12 +348,6 @@ Innan du avslutar övningen ska du kontrollera följande:
 
 ## Avsluta övningen
 
-Kontrollera att projektet inte innehåller några TypeScript-fel:
-
-```bash
-npm run typecheck
-```
-
 Kompilera och kör programmet:
 
 ```bash
