@@ -269,11 +269,6 @@ Använd endast de koncept vi har gått igenom hittills. Du behöver inte skapa e
 
 ## Avsluta övningen
 
-Kontrollera att projektet inte innehåller några TypeScript-fel:
-
-```bash
-npm run typecheck
-```
 
 Kompilera och kör programmet:
 
