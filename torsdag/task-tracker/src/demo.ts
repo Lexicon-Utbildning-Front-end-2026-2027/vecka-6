@@ -469,13 +469,327 @@ console.log(updatedSubjects);
 console.log(frontend);
 console.log(programming); */
 
-const subjects = ["HTML", "CSS", "Typescript"];
+/* const subjects = ["HTML", "CSS", "Typescript"]; */
 
 /* const first = subjects[0];
 const second = subjects[1]; */
 
-const [, second, third] = subjects;
+/* const [, second, third] = subjects; */
 
 /* console.log(first); */
-console.log(second);
-console.log(third);
+/* console.log(second);
+console.log(third); */
+/* 
+ const tasks: string[] = [
+  "Learn Typescript",
+  "Practice CSS",
+  "Learn Git",
+  "Update portfolio"
+];
+
+
+const newTask = "Learn React";
+
+if (!tasks.includes(newTask)) {
+    tasks.push(newTask);
+    console.log(`Task added: ${newTask}`);
+} else {
+    console.log("Task already exists!");
+}
+ */
+
+/* addTask("Learn React");
+addTask("Learn Python");
+ */
+
+/* function greet(name: string): void {
+  console.log(`Hello, ${name}`);
+}
+
+greet("Robert");
+greet("Mervin");
+greet("Maja");
+ */
+
+/* function displayTask(title: string, priority: number = 2): void {
+  console.log(`${title} - Priority: ${priority}`);
+}
+
+displayTask("Learn TypeScript", 3);
+displayTask("Practice CSS");
+ */
+
+
+/* function displayTask(title: string, description?: string): void {
+  console.log(title);
+
+  if (description) {
+    console.log(description);
+  }
+}
+
+displayTask("Learn Typescript", "Practice functions");
+displayTask("Learn Git");
+
+ */
+
+
+/* function add(a: number, b: number): number {
+  return a + b;
+}
+
+const result = add(5, 5);
+
+
+const slutresult = add(result, 3);
+
+console.log(slutresult); */
+
+
+/* function divide(a: number, b: number): number {
+  if (b === 0) {
+    return 0;
+  }
+  return a / b;
+}
+
+console.log(divide(10, 2));
+console.log(divide(10, 0));
+ */
+/* let total: number = 0; */
+
+/* function calculateTotal(price: number, quantity: number): number {
+ const total = price * quantity;
+
+  return total;
+}
+
+console.log(calculateTotal(100, 3));
+
+console.log(total);
+console.log(price); */
+
+/* const tasks: string[] = [
+    "Learn TypeScript",
+    "Practice CSS",
+    "Learn Git"
+];
+
+function taskExists(title: string): boolean {
+  return tasks.includes(title);
+}
+
+if (taskExists("Learn Git")) {
+  console.log("Task found");
+} */
+
+/* function double(value: number): number {
+  return value * 2;
+}
+
+console.log(double(5));
+
+
+const double2 = function (value: number): number {
+  return value * 2;
+};
+
+console.log(double2(5));
+
+
+const double3 = (value: number): number => {
+  return value * 2;
+};
+
+console.log(double3(5));
+
+// const double4 = (value: number): number => value * 2;
+const double4 = (value: number) => value * 2;
+
+console.log(double4(5)); */
+
+/* function sayHello(): void {
+  console.log("Hello");
+}
+
+function execute(callback: () => void): void {
+  callback();
+}
+
+execute(sayHello);
+
+ */
+/*
+sayHello    Referens till funktionen
+sayHello()  Anropar funktionen
+execute(sayHello)  Skickar funktionen som argument
+execute(sayHello())   Försöker skicka funktionen returvärde
+*/
+
+/* function execute(callback: () => void): void {
+  callback();
+}
+
+execute(() => {
+  console.log("Hello from a callback");
+})
+
+execute(() => {
+  console.log("Learn Typescript");
+})
+
+ */
+
+
+
+
+
+/* tasks.forEach((task, index) => {
+  console.log(`${index + 1}. ${task}`);
+}); */
+
+/* 
+const formattedTasks = tasks.map((task) => {
+  //return task.toUpperCase();
+
+})
+
+console.log(tasks);
+console.log(formattedTasks); */
+
+
+/* const titleLength = tasks.map((task) => task.length);
+
+console.log(titleLength);
+
+ */
+
+/* const tasks = [
+    "Learn TypeScript",
+    "Practice CSS",
+    "Learn Git",
+    "Learn SCSS"
+]; */
+
+
+/* const filteredTasks = tasks.filter((task) => {
+  return task.startsWith("Learning");
+})
+
+console.log(filteredTasks); */
+
+/* const searchQuery = "learn";
+
+const searchResults = tasks.filter((task) => {
+  return task.toLowerCase().includes(searchQuery.toLowerCase());
+});
+
+console.log(searchResults);
+ */
+
+
+
+/* const tasks = [
+    "Learn TypeScript",
+    "Practice CSS",
+    "Learn Git",
+    "Learn SCSS"
+]; */
+
+
+/* tasks.sort();
+
+console.log(tasks); */
+
+/* const sortedTasks = tasks.toSorted();
+
+console.log(tasks);
+console.log(sortedTasks);
+ */
+
+/* const numbers = [10, 2, 30, 5]; */
+
+/* console.log(numbers.toSorted()); */
+
+/* const ascending = numbers.toSorted((a, b) => a - b);
+const descending = numbers.toSorted((a, b) => b - a);
+
+console.log(ascending);
+console.log(descending);
+ */
+
+
+const tasks: string[] = [
+    "Learn TypeScript",
+    "Practice CSS",
+    "Learn Git",
+    "Update portfolio",
+    "Read documentation"
+];
+
+
+function addTask(title: string): void {
+  if (taskExists(title)) {
+    console.log("Task already exists");
+    return;
+  }
+
+  tasks.push(title);
+  console.log(`Task added: ${title}`);
+}
+
+
+function removeTask(title: string): void {
+  const index = tasks.indexOf(title);
+
+  if (index === -1) {
+    console.log("Task not found");
+    return;
+  }
+
+  tasks.splice(index, 1);
+  console.log(`Task removed: ${title}`);
+}
+
+
+function taskExists(title: string): boolean {
+  return tasks.includes(title);
+}
+
+
+function displayTasks(): void {
+  console.log(`
+    ===============================
+      TASK TRACKER
+    ===============================
+    `)
+  
+  if (tasks.length === 0) {
+    console.log("No tasks available");
+  } else {
+    tasks.forEach((task, index) => {
+      console.log(`${index + 1}. ${task}`);
+    });
+  }
+
+  console.log(`
+    ------------------------------
+     Total tasks: ${tasks.length}
+    ================================
+    `);
+}
+
+
+/* addTask("Learn React");
+addTask("Learn Python");
+addTask("Learn Git");
+
+removeTask("Learn Git");
+removeTask("Rabarberpaj");
+
+console.log(taskExists("Learn TypeScript"));
+console.log(taskExists("Learn Git")); */
+
+
+displayTasks();
+
