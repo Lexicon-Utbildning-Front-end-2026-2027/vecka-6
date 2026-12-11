@@ -719,7 +719,7 @@ console.log(descending);
  */
 
 
-const tasks: string[] = [
+/* const tasks: string[] = [
     "Learn TypeScript",
     "Practice CSS",
     "Learn Git",
@@ -778,7 +778,7 @@ function displayTasks(): void {
     ================================
     `);
 }
-
+ */
 
 /* addTask("Learn React");
 addTask("Learn Python");
@@ -791,5 +791,381 @@ console.log(taskExists("Learn TypeScript"));
 console.log(taskExists("Learn Git")); */
 
 
-displayTasks();
+/* displayTasks(); */
+/* 
+
+const tasks: string[] = [
+    "Learn TypeScript",
+    "Practice CSS",
+    "Learn Git",
+    "Update portfolio",
+    "Read documentation"
+];
+
+ */
+
+/* const taskTitle = "Learn TypeScript";
+const taskDescription = "Practice TypeScript fundamentals";
+const priority = 3;
+const estimatedMinutes = 60;
+
+let spentMinutes = 20;
+let isCompleted = false;
+ */
+
+/* const task = {
+  title: "Learn Typescript",
+  description: "Practice TS fundamentals",
+  priority: 3,
+  estimatedMinutes: 60,
+  spentMinutes: 20,
+  isCompleted: false
+}
+
+console.log(task); */
+
+/* const tasks = [
+  {
+    title: "Learn Typescript",
+    priority: 3,
+    isCompleted: false
+  },
+  {
+    title: "Practice CSS",
+    priority: 2,
+    isCompleted: true
+  },
+  {
+    title: "Learn Git",
+    priority: 1,
+    isCompleted: false
+  }
+] */
+
+/* const task = {
+  title: "Learn TypeScript",
+  priority: 3,
+  isCompleted: false
+};
+
+console.log(task);
+
+console.log(task.title);
+console.log(task.priority);
+console.log(task.isCompleted);
+
+console.log(task["title"]);
+
+task.title = "Learn Typescript and Javascript";
+task.priority = 2;
+
+console.log(task.title);
+console.log(task.priority);
+console.log(task.isCompleted); */
+
+/* const task = {
+  title: "Learn TypeScript",
+  priority: 3,
+  isCompleted: false,
+  time: {
+    estimated: 60,
+    spent: 20
+  },
+  tags: ["typescript", "frontend"]
+}
+
+console.log(task.title);
+console.log(task.time.estimated);
+console.log(task.tags[0]);
+
+task.time.spent += 10;
+task.tags.push("javascript");
+console.log(task.tags);
+
+console.log(task.time.spent); */
+
+
+/* const task1 = {
+    title: "Learn TypeScript",
+    priority: 3,
+    isCompleted: false
+};
+
+const task2 = {
+    title: "Practice CSS",
+    priority: "High",
+    completed: true
+};
+ */
+/* 
+type Task = {
+  title: string;
+  description?: string;
+  priority: number;
+  isCompleted: boolean;
+};
+
+
+const task1: Task = {
+  title: "Learn Typescript",
+  description: "Practice Typescript fundamentals",
+  priority: 3,
+  isCompleted: false
+}
+
+const task2: Task = {
+  title: "Practice CSS",
+  priority: 2,
+  isCompleted: true
+};
+
+console.log(task1.description);
+console.log(task2.description);
+
+const description = task2.description || "No description provided";
+
+ */
+/* 
+type Task = {
+  id: string;
+  title: string;
+  description?: string;
+  priority: number;
+  isCompleted: boolean;
+  estimatedMinutes: number;
+  spentMinutes: number;
+  createdAt: string;
+};
+
+const tasks: Task[] = [
+  {
+    id: "1",
+    title: "Learn TypeScript",
+    description: "Practice TypeScript fundamentals",
+    priority: 3,
+    isCompleted: false,
+    estimatedMinutes: 60,
+    spentMinutes: 20,
+    createdAt: "2026-12-11"
+  },
+  {
+    id: "2",
+    title: "Practice CSS",
+    priority: 2,
+    isCompleted: true,
+    estimatedMinutes: 45,
+    spentMinutes: 40,
+    createdAt: "2026-12-11"
+  },
+  {
+    id: "3",
+    title: "Learn Git",
+    priority: 1,
+    isCompleted: false,
+    estimatedMinutes: 30,
+    spentMinutes: 0,
+    createdAt: "2026-12-11"
+  }
+] */
+
+/* console.log(tasks[0]); */
+
+
+/* tasks.forEach((task) => {
+  console.log(`${task.title} - Priority: ${task.priority}`);
+})
+ */
+
+/* const taskTitles = tasks.map((task) => task.title);
+
+console.log(taskTitles);
+ */
+
+
+/* const completedTasks = tasks.filter((task) => !task.isCompleted);
+
+console.log(completedTasks); */
+
+/* const foundTask = tasks.find((task) => task.id === "2");
+
+console.log(foundTask); */
+
+
+/* const task = {
+  title: "Learn Typescript",
+  priority: 3,
+  isCompleted: false
+};
+
+/* const title = task.title;
+const priority = task.priority;
+const isCompleted = task.isCompleted; */
+
+/* const { title: taskTitle, priority } = task;
+
+console.log(taskTitle);
+console.log(priority);  */
+/* console.log(isCompleted); */
+
+
+/* const title = "Learn TypeScript";
+const priority = 3;
+const isCompleted = false;
+
+const task = {
+  title,
+  priority,
+  isCompleted
+}
+
+console.log(task); */
+
+/* function createTask(title: string, priority: number) {
+  return {
+    title,
+    priority,
+    isCompleted: false
+  };
+}
+
+const task = createTask("Learn CSS", 3);
+
+console.log(task); */
+
+
+/* const task = {
+  title: "Learn TypeScript",
+  priority: 3,
+  isCompleted: false
+};
+
+const taskCopy = { ...task };
+
+console.log(taskCopy);
+
+const updatedTask = {
+  ...task,
+  priority: 1
+}
+
+console.log(updatedTask); */
+
+
+/* let priority = 3;
+let anotherPriority = priority;
+
+anotherPriority = 1; */
+
+/* console.log(priority);
+console.log(anotherPriority); */
+
+
+/* const task = {
+    title: "Learn TypeScript",
+    priority: 3
+};
+
+const anotherTask = task;
+
+anotherTask.priority = 1;
+
+console.log(task.priority);
+console.log(anotherTask.priority); */
+
+
+/* const task = {
+    title: "Learn TypeScript",
+    isCompleted: false
+}; */
+
+
+// Mutation
+
+/* task.isCompleted = true; */
+
+// Immutable update
+
+/* const updatedTask = {
+  ...task,
+  isCompleted: true
+} */
+
+
+/* const task = {
+  title: "Learn TypeScript",
+  time: {
+    estimated: 60,
+    spent: 20
+  }
+}; */
+
+/* const taskCopy = { ...task };
+
+taskCopy.title = "Learn Javascript";
+taskCopy.time.spent = 40;
+
+console.log(task);
+console.log(taskCopy); */
+
+/* const taskCopy = {
+  ...task,
+  time: {
+    ...task.time
+  }
+}; */
+
+/* const taskCopy = structuredClone(task);
+
+taskCopy.time.spent = 40;
+
+console.log(task);
+console.log(taskCopy);  */
+
+/* function getBackup(): string[] {
+  return [...tasks];
+}
+
+function getBackup(): Task[] {
+  raturn structuredClone(tasks);
+} */
+
+
+/* const tasks = [
+  {
+    id: crypto.randomUUID(),
+    title: "Learn Typescript",
+    priority: 3
+  },
+  {
+    title: "Practice CSS",
+    priority: 2
+  },
+  {
+    title: "Learn typescript",
+    priority: 3
+  }
+]
+
+const id = crypto.randomUUID();
+
+console.log(id); */
+
+
+const now = new Date();
+
+console.log(now.toLocaleString("sv-SE"));
+
+
+const task = {
+  id: crypto.randomUUID(),
+  title: "Learn TypeScript",
+  priority: 3,
+  isCompleted: false,
+  createdAt: new Date().toISOString()
+};
+
+console.log(task);
+
+const createdAt = new Date(task.createdAt);
+console.log(createdAt.toLocaleDateString("sv-SE"));
 
