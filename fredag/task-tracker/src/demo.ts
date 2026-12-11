@@ -1,0 +1,795 @@
+/* let taskTitle = "Learn Typescript";
+let taskDescription = "blah blah"; */
+
+/* let taskTitle:string; */
+
+/* taskTitle = "Hej"; 
+
+console.log(taskTitle); */
+
+/* const appName = "Task Tracker";
+const appVersion = "1.0.0";
+
+let taskTitle = "Learn Typescript";
+let isCompleted = false;
+let spentMinutes = 0;
+
+console.log(appName); */
+
+/*
+string       Text             "Learn Typescript"
+number        Numeriskt värde 42
+boolean     Sant eller falst  true, false
+null        Avsiktligt avsaknad av värde  null
+undefined   Avsaknad av ett definierar värde   undefined
+*/
+
+
+//const taskTitle = "Learn Typescript";   // string
+//const estimatedMinutes = 60;            // number
+//const isCompleted = false;        // boolean   true eller false
+/* 
+console.log(typeof taskTitle);
+console.log(typeof estimatedMinutes);
+console.log(typeof isCompleted);  */
+
+
+/* let assignedTo: string | undefined;
+
+console.log(assignedTo);
+
+let dueDate: string | null = null;
+
+dueDate = "2026-12-18";
+
+console.log(dueDate);
+
+dueDate = null;
+
+console.log(dueDate); */
+
+
+/* const input = "60";
+console.log(input);
+console.log(typeof input);
+
+const minutes = Number(input);
+console.log(minutes);
+console.log(typeof minutes); */
+
+/* console.log("60" + 10);
+console.log(Number("60") + 10); */
+
+/*
+Number()      Konvertera till number      42
+String()      Konvertera till string      "42"
+Boolean()     Konvertera till boolean     true
+parseInt()    Tolka ett heltal       parseInt("42px", 10)   42
+parseFloat()  Tlka ett decimaltal     parseFloat("3.14")    3.14
+*/
+
+/* console.log(Boolean(2));
+console.log(parseInt("42px"));
+
+const input2 = "hello";
+console.log(Number(input2));
+
+console.log(typeof NaN); */
+
+
+/* const title1 = 'Learn Typescript';
+const title2 = "Learn Typescript";
+const title3 = `Learn Typescript`;
+
+const taskTitle = "Learn Typescript";
+const estimatedMinutes = 60; */
+
+/* console.log("Task: " + taskTitle);
+console.log("Estimated time: " + estimatedMinutes + " minutes"); */
+
+/* console.log(`Task: ${taskTitle}`);
+console.log(`Estimated time: ${estimatedMinutes} minutes`); */
+
+/* const estimatedMinutes = 60;
+const spentMinutes = 20;
+const enhet = "minutes"
+
+console.log(`Remaining time: ${estimatedMinutes - spentMinutes} ${enhet}`); */
+
+
+/* console.log("Task Tracker");
+console.log("Version 1.0.0"); */
+
+/* console.log("Task Tracker\nVersion 1.0.0\n\nUser: admin");
+
+console.log(`Task Tracker
+Version 1.0.0
+
+User: admin`); */
+
+
+/*
++     addition    10+3    13
+-     subtration  10-3    7
+*     multiplikation  10*3  30
+/     divition      10/2    5
+%     Rest/remainer)    10%3    1      10%2   0   10%7   3
+**    potens          2**3    8
+
+
+10 % 2  0
+11 % 2    1
+
+*/
+
+
+/* let spentMinutes = 20; */
+
+/* spentMinutes = spentMinutes + 10;  */
+/* spentMinutes += 10; */
+
+/* spentMinutes = spentMinutes - 10;  */
+/* spentMinutes -= 10;
+
+spentMinutes *= 10;
+spentMinutes /= 10;
+
+spentMinutes++;    // spentMinutes = spentMinutes + 1
+spentMinutes--;     // -1
+
+console.log(spentMinutes);
+
+console.log((10 + 5) * 2);
+ */
+/*
+5===5   true
+5==="5"    false
+5!="5"    false
+5!==3   true
+5>3         true
+5<3       false
+>=   mer än eller lika med
+<=  mindre än eller lika med  
+*/
+
+/* const isOverTime = spentMinutes > estimatedMinutes;  */ //true
+
+
+/* const hasHighPriority = true;
+const isOverTime = true;
+
+const needsAttention = hasHighPriority && (5 < 3);  // && = AND , || = OR
+
+console.log(needsAttention); */
+
+
+/* const estimatedMinutes = 60;
+const spentMinutes = 45;
+
+if (spentMinutes > estimatedMinutes) {
+  console.log("Warning: Estimated time exceeded!");
+}
+
+console.log("Program finished"); */
+
+/* const isCompleted = false;
+
+if (isCompleted) {
+  console.log("Task Completed");
+} else {
+  console.log("Task not completed")
+} */
+
+
+/* const priority: number = 3;
+const isCompleted = false;
+
+if (priority === 3 && !isCompleted) {
+  console.log("High priority");
+} else if (priority === 2) {
+  console.log("Medium priority");
+} else {
+  console.log("Low priority");
+} */
+
+
+/* const priority: number = 1;
+const isCompleted = false;
+
+switch (priority) {
+  case 1:
+    console.log("Low priority");
+    break;
+  
+  case 2:
+    console.log("Medium Priority");
+    break;
+  
+  case 3:
+    console.log("High priority");
+    break;
+  
+  default:
+    console.log("Invalid priority");
+} */
+
+
+/* const isCompleted = true; */
+
+/* let status: string;
+
+if (isCompleted) {
+  status = "Completed";
+} else {
+  status = "Not Completed";
+} */
+
+/* const status = isCompleted ? "Completed" : "Not completed"; */
+
+/* const status = isCompleted ? {
+  // kod här om true
+} : {
+  // kod här om false;
+};
+
+console.log(status); */
+
+
+/* const taskTitle1 = "Learn Typescript";
+const taskTitle2 = "Practice CSS";
+const taskTitle3 = "Learn Git";
+
+console.log(taskTitle1);
+console.log(taskTitle2);
+console.log(taskTitle3);
+ */
+
+/* const priorities: number[] = [1, 2, 3];
+
+const completed: boolean[] = [true, false, false]; */
+
+/* const tasks:string[] = [
+  "Learn Typescript",
+  "Practice CSS",
+  "Learn Git",
+  "Drink Coffee",
+  "Walk the dog"
+];
+
+console.log(tasks);
+
+console.log(tasks[0]);
+console.log(tasks[1]);
+console.log(tasks[2]);
+console.log(tasks[4]);
+
+tasks[3] = "Drink Tea";
+
+console.log(tasks[3]);
+
+console.log(tasks.length); */
+
+
+
+/*
+
+push()      Lägger till sist
+pop()       Tar bort sist
+unshift()   Lägger till först
+shift()     Tar bort först
+*/
+
+/* tasks.push("Update portfolio");
+console.log(tasks);
+
+console.log(tasks.pop());
+console.log(tasks);
+
+tasks.unshift("Read documentation");
+console.log(tasks);
+
+console.log(tasks.shift());
+console.log(tasks); */
+
+
+
+/* console.log(tasks.includes("Learn Git"));
+
+console.log(tasks.includes("Learn React")); */
+
+/* const newTask = "Learn React";
+
+if (!tasks.includes(newTask)) {
+  tasks.push(newTask);
+} else {
+  console.log("Task already exists");
+}
+
+console.log(tasks); */
+
+/* console.log(tasks.indexOf("Practice CSS"));
+console.log(tasks.indexOf("Learn Python")); */
+
+
+
+/* console.log(tasks);
+
+tasks.splice(1, 1);
+
+console.log(tasks); */
+
+/* const taskToRemove = "Practice CSS";
+
+const index = tasks.indexOf(taskToRemove);
+
+if (index !== -1) {
+  tasks.splice(index, 1);
+} else {
+  console.log("Task not found!");
+} */
+
+
+/* tasks.splice(-1, 1);
+console.log(tasks); */
+
+/* const tasks: string[] = [
+  "Learn Typescript",
+  "Practice CSS",
+  "Learn Git"
+];
+
+console.log(tasks);
+
+tasks.splice(1, 1, "Learn React");
+console.log(tasks); */
+
+/* const tasks: string[] = [
+  "Learn Typescript",
+  "Practice CSS",
+  "Learn Git",
+  "Update portfolio"
+];
+
+const selectedTasks = tasks.slice(1, 3);
+
+console.log(tasks);
+console.log(selectedTasks);
+ */
+
+/* const tasks: string[] = [
+  "Learn Typescript",
+  "Practice CSS",
+  "Learn Git",
+  "Update portfolio"
+];
+ */
+/* console.log(tasks[0]);
+console.log(tasks[1]);
+console.log(tasks[2]);
+console.log(tasks[3]); */
+
+/* for (let i = 0; i < tasks.length; i++) {
+  console.log(tasks[i]);
+} */
+
+
+/* let i = 0;
+
+while (i < tasks.length) {
+  console.log(tasks[i]);
+  i++;
+} */
+
+/* for (const task of tasks) {
+  console.log(task);
+} */
+
+/*
+for       När vi behöver ett index eller en räknare.
+while     När något ska upprepas så länge ett villkor är sant.
+for...of  När vi vill komma åt varje värde i en array.
+*/
+
+
+/* const tasks: string[] = [
+  "Learn Typescript",
+  "Practice CSS",
+  "Learn Git",
+  "Update portfolio"
+];
+
+for (const task of tasks) {
+  console.log(task);
+
+  if (task === "Practice CSS") {
+    console.log("Task found!");
+    break;
+  }
+}
+
+console.log("Finished");
+ */
+
+/* const tasks: string[] = [
+  "Learn Typescript",
+  "",
+  "Practice CSS",
+  "",
+  "Learn Git",
+  "Update portfolio"
+];
+
+for (const task of tasks) {
+  if (task === "") {
+    continue;
+  }
+  console.log(task);
+} */
+
+
+/* for (let row = 1; row <= 3; row++) {
+  for (let column = 1; column <= 3; column++) {
+    console.log(row, column);
+    if (column === 2) {
+      break;
+    }
+  }
+} */
+
+/* 
+let original = 10;
+let copy = original;
+
+copy = 20;
+
+console.log(original);
+console.log(copy);
+ */
+
+/* const original = ["HTML", "CSS"];
+const copy = [...original];
+
+copy.push("Typescript");
+
+console.log(original);
+console.log(copy);
+ */
+/* 
+const frontend = ["HTML", "CSS"];
+const programming = ["JavaScript", "Typescript"];
+
+const subjects = [...frontend, ...programming];
+
+const updatedSubjects = [...subjects, "React"];
+
+console.log(updatedSubjects);
+ */
+
+/* console.log(subjects);
+console.log(frontend);
+console.log(programming); */
+
+/* const subjects = ["HTML", "CSS", "Typescript"]; */
+
+/* const first = subjects[0];
+const second = subjects[1]; */
+
+/* const [, second, third] = subjects; */
+
+/* console.log(first); */
+/* console.log(second);
+console.log(third); */
+/* 
+ const tasks: string[] = [
+  "Learn Typescript",
+  "Practice CSS",
+  "Learn Git",
+  "Update portfolio"
+];
+
+
+const newTask = "Learn React";
+
+if (!tasks.includes(newTask)) {
+    tasks.push(newTask);
+    console.log(`Task added: ${newTask}`);
+} else {
+    console.log("Task already exists!");
+}
+ */
+
+/* addTask("Learn React");
+addTask("Learn Python");
+ */
+
+/* function greet(name: string): void {
+  console.log(`Hello, ${name}`);
+}
+
+greet("Robert");
+greet("Mervin");
+greet("Maja");
+ */
+
+/* function displayTask(title: string, priority: number = 2): void {
+  console.log(`${title} - Priority: ${priority}`);
+}
+
+displayTask("Learn TypeScript", 3);
+displayTask("Practice CSS");
+ */
+
+
+/* function displayTask(title: string, description?: string): void {
+  console.log(title);
+
+  if (description) {
+    console.log(description);
+  }
+}
+
+displayTask("Learn Typescript", "Practice functions");
+displayTask("Learn Git");
+
+ */
+
+
+/* function add(a: number, b: number): number {
+  return a + b;
+}
+
+const result = add(5, 5);
+
+
+const slutresult = add(result, 3);
+
+console.log(slutresult); */
+
+
+/* function divide(a: number, b: number): number {
+  if (b === 0) {
+    return 0;
+  }
+  return a / b;
+}
+
+console.log(divide(10, 2));
+console.log(divide(10, 0));
+ */
+/* let total: number = 0; */
+
+/* function calculateTotal(price: number, quantity: number): number {
+ const total = price * quantity;
+
+  return total;
+}
+
+console.log(calculateTotal(100, 3));
+
+console.log(total);
+console.log(price); */
+
+/* const tasks: string[] = [
+    "Learn TypeScript",
+    "Practice CSS",
+    "Learn Git"
+];
+
+function taskExists(title: string): boolean {
+  return tasks.includes(title);
+}
+
+if (taskExists("Learn Git")) {
+  console.log("Task found");
+} */
+
+/* function double(value: number): number {
+  return value * 2;
+}
+
+console.log(double(5));
+
+
+const double2 = function (value: number): number {
+  return value * 2;
+};
+
+console.log(double2(5));
+
+
+const double3 = (value: number): number => {
+  return value * 2;
+};
+
+console.log(double3(5));
+
+// const double4 = (value: number): number => value * 2;
+const double4 = (value: number) => value * 2;
+
+console.log(double4(5)); */
+
+/* function sayHello(): void {
+  console.log("Hello");
+}
+
+function execute(callback: () => void): void {
+  callback();
+}
+
+execute(sayHello);
+
+ */
+/*
+sayHello    Referens till funktionen
+sayHello()  Anropar funktionen
+execute(sayHello)  Skickar funktionen som argument
+execute(sayHello())   Försöker skicka funktionen returvärde
+*/
+
+/* function execute(callback: () => void): void {
+  callback();
+}
+
+execute(() => {
+  console.log("Hello from a callback");
+})
+
+execute(() => {
+  console.log("Learn Typescript");
+})
+
+ */
+
+
+
+
+
+/* tasks.forEach((task, index) => {
+  console.log(`${index + 1}. ${task}`);
+}); */
+
+/* 
+const formattedTasks = tasks.map((task) => {
+  //return task.toUpperCase();
+
+})
+
+console.log(tasks);
+console.log(formattedTasks); */
+
+
+/* const titleLength = tasks.map((task) => task.length);
+
+console.log(titleLength);
+
+ */
+
+/* const tasks = [
+    "Learn TypeScript",
+    "Practice CSS",
+    "Learn Git",
+    "Learn SCSS"
+]; */
+
+
+/* const filteredTasks = tasks.filter((task) => {
+  return task.startsWith("Learning");
+})
+
+console.log(filteredTasks); */
+
+/* const searchQuery = "learn";
+
+const searchResults = tasks.filter((task) => {
+  return task.toLowerCase().includes(searchQuery.toLowerCase());
+});
+
+console.log(searchResults);
+ */
+
+
+
+/* const tasks = [
+    "Learn TypeScript",
+    "Practice CSS",
+    "Learn Git",
+    "Learn SCSS"
+]; */
+
+
+/* tasks.sort();
+
+console.log(tasks); */
+
+/* const sortedTasks = tasks.toSorted();
+
+console.log(tasks);
+console.log(sortedTasks);
+ */
+
+/* const numbers = [10, 2, 30, 5]; */
+
+/* console.log(numbers.toSorted()); */
+
+/* const ascending = numbers.toSorted((a, b) => a - b);
+const descending = numbers.toSorted((a, b) => b - a);
+
+console.log(ascending);
+console.log(descending);
+ */
+
+
+const tasks: string[] = [
+    "Learn TypeScript",
+    "Practice CSS",
+    "Learn Git",
+    "Update portfolio",
+    "Read documentation"
+];
+
+
+function addTask(title: string): void {
+  if (taskExists(title)) {
+    console.log("Task already exists");
+    return;
+  }
+
+  tasks.push(title);
+  console.log(`Task added: ${title}`);
+}
+
+
+function removeTask(title: string): void {
+  const index = tasks.indexOf(title);
+
+  if (index === -1) {
+    console.log("Task not found");
+    return;
+  }
+
+  tasks.splice(index, 1);
+  console.log(`Task removed: ${title}`);
+}
+
+
+function taskExists(title: string): boolean {
+  return tasks.includes(title);
+}
+
+
+function displayTasks(): void {
+  console.log(`
+    ===============================
+      TASK TRACKER
+    ===============================
+    `)
+  
+  if (tasks.length === 0) {
+    console.log("No tasks available");
+  } else {
+    tasks.forEach((task, index) => {
+      console.log(`${index + 1}. ${task}`);
+    });
+  }
+
+  console.log(`
+    ------------------------------
+     Total tasks: ${tasks.length}
+    ================================
+    `);
+}
+
+
+/* addTask("Learn React");
+addTask("Learn Python");
+addTask("Learn Git");
+
+removeTask("Learn Git");
+removeTask("Rabarberpaj");
+
+console.log(taskExists("Learn TypeScript"));
+console.log(taskExists("Learn Git")); */
+
+
+displayTasks();
+

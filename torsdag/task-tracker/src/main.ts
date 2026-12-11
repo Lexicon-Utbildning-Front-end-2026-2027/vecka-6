@@ -53,7 +53,7 @@ function removeTask(title: string): void {
 }
 
 // Get the number of tasks
-function getTaskCount(taskList: string[] = tasks): number {
+function getTaskCount(taskList: string[]= tasks ): number {
     return taskList.length;
 }
 
